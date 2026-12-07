@@ -1,0 +1,45 @@
+{
+  "prepared": true,
+  "published": false,
+  "deposited": false,
+  "production_ready": false,
+  "receipt_revision": "19 candidate",
+  "retention": "forever; append-only public history",
+  "customer_data": false,
+  "legacy_reader": "Preserved byte-for-byte existing reader; its embedded trust snapshot is historical, not current. New candidate does not silently repin it.",
+  "destinations": [
+    {
+      "url": "https://timevolt.com/receipt-format/verification-material/",
+      "status": "proposed convenience copy"
+    },
+    {
+      "url": "https://github.com/uplinc/timevolt-verification",
+      "status": "proposed public source release"
+    },
+    {
+      "url": "https://archive.org/details/timevolt-verification-material",
+      "status": "proposed independent full-file deposit; no accession exists here"
+    },
+    {
+      "name": "Zenodo Timevolt verification material",
+      "status": "independent full-file deposit; DOI unassigned"
+    }
+  ],
+  "verified_authority": {
+    "authority_path": "keys/authority/authority.jws.json",
+    "evidence_path": "keys/authority/EVIDENCE.json",
+    "root_fingerprint": "24be66bbe6ced6b06f93487429f1f0f879e2d3d3c4ae3a9e9283e56804ea57fd",
+    "sha256": "71550ac84f4e8473d5cd007874757575de039a71643e2b977f562e040dfb8321"
+  },
+  "missing": [
+    "verified historical TSA intermediate/policy/revocation material coverage",
+    "reviewed public conformance vectors and complete historical key inventory",
+    "named preservation custodian/successor",
+    "actual independent deposits and anonymous read-back"
+  ],
+  "offline_limits": [
+    "Saved inclusion is not today’s active chain.",
+    "Offline key history cannot reveal a later retirement or compromise.",
+    "No per-timevolt lookup or public issuance log is needed."
+  ]
+}

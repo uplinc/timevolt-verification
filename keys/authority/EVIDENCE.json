@@ -1,0 +1,63 @@
+{
+  "authority": {
+    "alg": "Ed25519",
+    "allowed_profiles": [
+      "https://timevolt.com/profiles/private-receipt/v2"
+    ],
+    "format": "timevolt-key-authority/1",
+    "issuer": "tvp:issuer:timevolt",
+    "kid": "tvk:sha256:c302de1757bb67de37508b5211e2184354a15b6108908fc3023908c85b11d484",
+    "not_before": "2026-12-07T20:00:00.000Z",
+    "public_key": "ilXGUGk86obmJ6vxhZ7XjVPhB27DCzTfjRBd5KmarWw",
+    "status": "active"
+  },
+  "authority_jws_sha256": "71550ac84f4e8473d5cd007874757575de039a71643e2b977f562e040dfb8321",
+  "bitcoin_evidence": "bitcoin/CHECK.json",
+  "format": "timevolt-public-authority-evidence/1",
+  "imprint_sha256": "fe8677b3780b22c0bf13851c1d478a45b7ee5d2238d47ea14d4610cc3d532dd5",
+  "root_fingerprint": "24be66bbe6ced6b06f93487429f1f0f879e2d3d3c4ae3a9e9283e56804ea57fd",
+  "root_publication": "https://gist.github.com/uplinc/6f8b66816081f7ba5c8c7274ed1ce735",
+  "timestamp_policy": "timevolt-free-pilot-tsa/2",
+  "timestamp_proofs": {
+    "digicert": {
+      "certificates": [
+        "cert-2da09da7f4131f9fe72db6c5e6e9c9656755af043f1ea742cc0d2120e141ebfc.der",
+        "cert-ca0b1554ecd901ea19dcad8749e9f2648c8d6dfcea1add9d2c2109415bb82ccd.der",
+        "cert-33846b545a49c9be4903c60e01713c1bd4e4ef31ea65cd95d69e62794f30b941.der"
+      ],
+      "nonce_hex": "9e09203c5b89693eda1099de467b5cdd",
+      "validation": {
+        "authority_accuracy": null,
+        "authority_time": "2026-12-07T17:52:18.000Z",
+        "authority_time_asn1": "20261207175218Z",
+        "certificate_validation_time": "2026-12-07T17:52:18.000Z",
+        "policy": "2.16.840.1.114412.7.1",
+        "provider": "digicert",
+        "revocation_checked": false,
+        "root_sha256": "552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988",
+        "signer_certificate_sha256": "2da09da7f4131f9fe72db6c5e6e9c9656755af043f1ea742cc0d2120e141ebfc",
+        "validated": true
+      }
+    },
+    "sigstore": {
+      "certificates": [
+        "cert-85f927bc07ab62cac3b44356c10efc81b2c6883fda7ab9e6d870d9d13acd05b7.der"
+      ],
+      "nonce_hex": "d149e3ebcfa85ac2a71f12f1f5792974",
+      "validation": {
+        "authority_accuracy": {
+          "seconds": 1
+        },
+        "authority_time": "2026-12-07T17:43:20.000Z",
+        "authority_time_asn1": "20261207174320Z",
+        "certificate_validation_time": "2026-12-07T17:43:20.000Z",
+        "policy": "1.3.6.1.4.1.57264.2",
+        "provider": "sigstore",
+        "revocation_checked": false,
+        "root_sha256": "2aca8fea5d3ce48b01cc77076293c280e6c23ffe44034757ee7833ca9f45d633",
+        "signer_certificate_sha256": "85f927bc07ab62cac3b44356c10efc81b2c6883fda7ab9e6d870d9d13acd05b7",
+        "validated": true
+      }
+    }
+  }
+}

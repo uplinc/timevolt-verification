@@ -1,0 +1,14 @@
+{
+  "name": "timevolt-staging-evidence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "asn1js": "4.0.0",
+    "pkijs": "4.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

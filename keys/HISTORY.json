@@ -1,0 +1,17 @@
+{
+  "complete": false,
+  "history": [
+    {
+      "kid": "tvk:sha256:c302de1757bb67de37508b5211e2184354a15b6108908fc3023908c85b11d484",
+      "status": "active",
+      "not_before": "2026-12-07T20:00:00.000Z",
+      "record": "authority/authority.jws.json",
+      "sha256": "71550ac84f4e8473d5cd007874757575de039a71643e2b977f562e040dfb8321",
+      "evidence": "authority/EVIDENCE.json"
+    }
+  ],
+  "missing": [
+    "independently reconciled full history including any later key events"
+  ],
+  "rule": "The earliest not_before and immutable earliest cutoff govern; later active records cannot erase a cutoff."
+}

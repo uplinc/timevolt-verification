@@ -1,0 +1,10 @@
+{
+  "root_sha256": "a6379e7cecc05faa3cbf076013d745e327bbbaa38c0b9af22469d4701d18aabc",
+  "policies": [
+    "1.2.3.4.1"
+  ],
+  "chain_sha256": [
+    "32e841a95cc1164101ffde41298ef2fc75c1c4372ef095e88a6bbd47dfb191fc",
+    "a6379e7cecc05faa3cbf076013d745e327bbbaa38c0b9af22469d4701d18aabc"
+  ]
+}

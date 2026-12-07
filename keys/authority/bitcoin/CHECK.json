@@ -1,0 +1,65 @@
+{
+  "attested_heights": [
+    979177,
+    979179
+  ],
+  "bitcoin": {
+    "block_hash": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+    "header": "00203e2fef3a50108ba5c944e4b8adc588e7f7ae24bb93294973010000000000000000006b176dc3e4cf7749ad2851d05f97ec810f9602fc1195cfe0fe63912d19e39669a3f2166ba3f0011756304aac",
+    "height": 979177,
+    "network": "mainnet"
+  },
+  "calendar_upgrades": [
+    {
+      "calendar": "https://bob.btc.calendar.opentimestamps.org",
+      "commitment": "6b16f03a9bf445cdabcc4ec18abc3ceeed0b49a27b22e255ba9f1acb2a3c54d48e610f1db519e48d76b5d1da",
+      "response_file": "bob-upgrade-6b16f03a9bf445cd.bin",
+      "sha256": "c10ecc26435a8a1cdb1fe7c03154c007388a33023620d8bee7f12d90a85d5d38",
+      "status": "parsed"
+    },
+    {
+      "calendar": "https://alice.btc.calendar.opentimestamps.org",
+      "commitment": "6b16f039e896482aeb1c20faaebbe1a39e0c22520937fb2a53d1de5b355748cbc3ab4151ba21fb151a87651d",
+      "response_file": "alice-upgrade-6b16f039e896482a.bin",
+      "sha256": "2655cf1887cb4d22b6b5d25b8c6ba044fc996e2f5cf23c055a44489d99c248f5",
+      "status": "parsed"
+    }
+  ],
+  "checked_at": "2026-12-07T19:22:24.173506+00:00",
+  "imprint": "fe8677b3780b22c0bf13851c1d478a45b7ee5d2238d47ea14d4610cc3d532dd5",
+  "inclusion": {
+    "bitcoin_block_time": "2026-12-07T17:53:39.000Z",
+    "block_hash": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+    "claimed_height": 979177,
+    "complete": true,
+    "network": "mainnet"
+  },
+  "observations": [
+    {
+      "active_hash_at_height": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+      "block_hash": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+      "block_height": 979177,
+      "checked_at": "2026-12-07T19:22:27.659757Z",
+      "confirmations": 9,
+      "in_best_chain": true,
+      "source": "mempool.space",
+      "source_url": "https://mempool.space/api",
+      "tip_hash": "000000000000000000015d783547f6ffe93c1bca5bb7889a82f9c30602a79433",
+      "tip_height": 979185
+    },
+    {
+      "active_hash_at_height": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+      "block_hash": "00000000000000000001b2f9a0876abac8bb9d393c8973e2daf5e563ebbcc48a",
+      "block_height": 979177,
+      "checked_at": "2026-12-07T19:22:27.064767Z",
+      "confirmations": 9,
+      "in_best_chain": true,
+      "source": "blockstream.info",
+      "source_url": "https://blockstream.info/api",
+      "tip_hash": "000000000000000000015d783547f6ffe93c1bca5bb7889a82f9c30602a79433",
+      "tip_height": 979185
+    }
+  ],
+  "status": "confirmed",
+  "subject": "signed-authority"
+}

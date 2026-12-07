@@ -1,0 +1,17 @@
+Timevolt private receipt, profile private-receipt/v2: meaning
+
+1. A record of type com.timevolt.receipt.v1 under this profile is Timevolt's statement that a request was authenticated using receipt-key credentials, and that the pseudonym in data.adoption.principal adopted the commitment in data.declaration_commitment under the named service policy and quote.
+
+2. The pseudonym does not identify a person or device. The adoption method receipt-key-capability describes authentication with credentials. The record contains Timevolt's signature, not a client signature; it does not establish who controlled those credentials or which device sent the request.
+
+3. The declaration commitment binds, through its private opening, the adopted statement and manifest of per-file salted commitments. Timevolt did not receive or assess the statement, originals, file fingerprints or openings. The statement is an unassessed assertion, not an established fact.
+
+4. data.received_at and data.adoption.adopted_at identify durable acceptance on Timevolt's clock; data.issued_at identifies actual issuance on that clock. None is an independent date. RFC 3161 and OpenTimestamps evidence binds the anchor material separately. A TSA's reported time has its stated uncertainty, if any; Bitcoin's miner-reported block time does not establish an exact UTC creation time.
+
+5. Matching openings and originals establish only that those exact bytes were committed. They do not establish authorship, capture time, truth, participation, consent, ownership or a claimed occurrence. Naming a subject confers no authority, right or obligation.
+
+6. The signed record is immutable. Delivery versions, status observations, corrections, quota decisions and collection rights are separate, unsigned service or verifier observations; they never alter or add a signature to that record. A complete saved receipt remains checkable without customer-specific storage at Timevolt. A partial or Pending file proves only the parts actually checked.
+
+7. Validation requires the exact pinned schemas and these semantics, an issuer signature authorized for this profile by the root key-authority history, and usable independent proof time at or after the kid's earliest not_before and strictly before its earliest retirement or compromise cutoff, if any. Retirement and compromise cutoffs cannot be moved later or removed by later active records. If available evidence cannot establish the required time relation, authorization is indeterminate, not established. Known cryptographic or structural failure outranks unknown-format handling.
+
+8. Offline checking uses the included evidence and the public trust-history snapshot supplied. It cannot establish the latest trust history or current Bitcoin chain. A saved confirmation observation is always reported as of its check time. Current checking is a separate explicit operation; permanently archived public material contains signing keys and their history, never individual receipt records.

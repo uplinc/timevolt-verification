@@ -1,0 +1,5 @@
+{
+  "raw_public_key_hex": "8a55c650693cea86e627abf1859ed78d53e1076ec30b34df8d105de4a99aad6c",
+  "fingerprint": "c302de1757bb67de37508b5211e2184354a15b6108908fc3023908c85b11d484",
+  "trust": "Root-signed receipt authority included in keys/authority. Check the signed record and current history before relying on the key."
+}

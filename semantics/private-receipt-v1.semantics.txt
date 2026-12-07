@@ -1,0 +1,17 @@
+Timevolt private receipt, profile private-receipt/v1: meaning
+
+1. A record of type com.timevolt.receipt.v1 under this profile is a statement by its issuer, Timevolt, that a request was submitted using the capability of a Timevolt receipt key, and that the declarant named in data.adoption.principal adopted the declaration commitment in data.declaration_commitment, under the service policy and quote named in the record.
+
+2. The declarant identifier is a per-record pseudonym. It does not identify a person. The adoption method receipt-key-capability means that a device holding the receipt key's capability made the request. It is not a signature by a person and not an identity check.
+
+3. The declaration commitment binds, through its private opening, an exact statement written or adopted by the declarant and an exact list of file digests. Timevolt did not receive, read or assess the statement or the files. data.content_assessment "unassessed" records this. The statement is the declarant's assertion; its truth is not established by this record.
+
+4. data.received_at, data.adoption.adopted_at and data.issued_at are times read from Timevolt's own clock. They are not independent time evidence. Independent time evidence, when present, consists of RFC 3161 timestamp tokens and OpenTimestamps proofs over the record's anchor material, and shows only that the anchor material existed by the time each proof establishes.
+
+5. A matching opening shows that the offered statement and files are the ones committed. It does not show when files were created, what they depict, who made them, that any named subject took part or consented, or that any claimed occurrence happened.
+
+6. Naming a subject or a claimed occurrence inside a declaration creates no right, duty, consent or authority for anyone.
+
+7. A record never changes. A correction, response or later claim is a new record. A record under this profile states nothing about records made after it.
+
+8. A record is valid under this profile only if its signature verifies under a key that a Timevolt key-authority record authorizes for this profile, and its earliest independent time evidence precedes any compromise cutoff stated in a later key-authority record.
